@@ -43,6 +43,6 @@ footer{margin-top:3rem;background:var(--board);color:var(--chalk);padding:2rem 0
 <div><h3>Playground</h3><p>Games and sports every week.</p></div></div></section>
 <section id="admissions"><h2>Admissions</h2><ol><li>Visit the school office and collect the form.</li><li>Submit it with the birth certificate and photos.</li><li>Meet the principal and confirm the seat.</li></ol></section>
 </div>
-<footer><div class="wrap"><h2>Contact us</h2><p>Address: seetharampuram<br>Phone: 9988776621<br>Email:ariarka@gmail.com</p></div></footer>
+<footer><div class="wrap"><h2>Contact us</h2><p>Address: seetharampuram tuni<br>Phone: 7989236374<br>Email:ariarka@gmail.com</p></div></footer>
 </body>
 </html>
