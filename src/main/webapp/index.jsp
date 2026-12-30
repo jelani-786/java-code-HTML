@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Your School Name</title>
+<title>sri arka</title>
 <meta name="claude:search" content="A one-page school website template with sections for about, classes, facilities, admissions and contact. Styled like a ruled notebook and blackboard. All school details are placeholders.">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +43,6 @@ footer{margin-top:3rem;background:var(--board);color:var(--chalk);padding:2rem 0
 <div><h3>Playground</h3><p>Games and sports every week.</p></div></div></section>
 <section id="admissions"><h2>Admissions</h2><ol><li>Visit the school office and collect the form.</li><li>Submit it with the birth certificate and photos.</li><li>Meet the principal and confirm the seat.</li></ol></section>
 </div>
-<footer><div class="wrap"><h2>Contact us</h2><p>Address: your school address<br>Phone: your phone number<br>Email: your email address</p></div></footer>
+<footer><div class="wrap"><h2>Contact us</h2><p>Address: seetharampuram<br>Phone: 9988776621<br>Email:ariarka@gmail.com</p></div></footer>
 </body>
 </html>
